@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:lat_kuis_123230031/models/movie_model.dart';
-import 'package:url_launcher/url_launcher.dart'; // Perlu plugin url_launcher di pubspec.yaml
+import 'package:url_launcher/url_launcher.dart'; // Perlu plugin url_launcher di pubspec.yaml yaa
 
 class MovieDetailPage extends StatelessWidget {
   final MovieModel movie;

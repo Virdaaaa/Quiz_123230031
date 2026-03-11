@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lat_kuis_123230031/movie_list_page.dart';
+import 'package:lat_kuis_123230031/movie_list_page.dart'; // habis dari login langsung ke movie list page, jadi harus import movie list page juga yaa
 
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});

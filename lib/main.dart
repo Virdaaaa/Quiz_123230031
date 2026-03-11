@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:lat_kuis_123230031/login_page.dart';
+import 'package:lat_kuis_123230031/login_page.dart'; // ini juga harus sesuai sama sama folder yang ada di file manager
 
 void main() => runApp(const MinilenstApp());
 

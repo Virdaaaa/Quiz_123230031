@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:lat_kuis_123230031/models/movie_model.dart';
-import 'movie_detail_page.dart';
+import 'package:lat_kuis_123230031/models/movie_model.dart'; // nah di sini movie model itu jgn lupa di import karena kita butuh data dari movie model untuk di tampilkan di movie list page
+import 'movie_detail_page.dart'; 
 
 class MovieListPage extends StatelessWidget {
   final String username;
